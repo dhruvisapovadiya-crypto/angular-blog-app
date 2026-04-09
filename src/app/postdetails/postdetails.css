@@ -1,0 +1,71 @@
+.postpage {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.row1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.row {
+    width: 20%;
+    margin-left: 550px;
+}
+
+.row2 {
+    display: flex;
+}
+
+button {
+    background: rgb(109, 156, 239);
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 25px;
+    border: 2px solid rgb(255, 255, 255);
+
+}
+
+.card {
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgb(214, 214, 214);
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px #e6fcd5;
+    width: 100%;
+    min-height: 260px;
+    padding: 15px;
+}
+
+.card-body {
+    padding-bottom: 50px;
+}
+
+.action-buttons {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+
+.delete-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+    color: #f44336;
+}
+
+
+.edit-btn {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+    color: #2196f3;
+}     

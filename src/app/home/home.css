@@ -1,0 +1,76 @@
+.home {
+  display: flex;
+  flex-direction: row;
+  height: 85vh;
+}
+
+.text {
+  width: 60%;
+}
+
+h1 {
+  font-family: 'Akshar';
+  font-size: 100px; 
+  margin-top: 80px;
+  margin-left: 50px;
+}
+
+
+p {
+  margin-left: 50px;
+  font-size: 22px;
+  font-family: 'Akshar';
+}
+
+
+button {
+  height: 40px;
+  width: 190px;
+  font-size: 18px;
+  color: white;
+  background-color: black;
+  margin-left: 50px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+
+.image {
+  width: 40%;
+  padding-left: 50px;
+}
+
+@media (max-width: 768px) {
+
+  .home {
+    flex-direction: column; 
+    text-align: center;
+  }
+
+  .text, .image {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 40px; 
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  p {
+    font-size: 16px;
+    margin-left: 0;
+    padding: 0 20px;
+  }
+
+  button {
+    margin-left: 0;
+    width: 80%;
+  }
+
+  .image {
+    padding-left: 0;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+  }
+}

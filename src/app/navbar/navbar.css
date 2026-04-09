@@ -1,0 +1,46 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e6fcd5;
+    padding: 18px 60px;
+    color: black;
+    cursor: pointer;
+
+}
+
+h2{
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  position: relative;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+.nav a::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  background: rgb(0, 0, 0);
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.start{
+    margin-left: 20px;
+    border-radius: 20px;
+    background: black;
+    color: white;
+    padding: 4px;
+    font-size: 15px;
+
+}

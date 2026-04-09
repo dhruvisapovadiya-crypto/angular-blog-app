@@ -1,0 +1,72 @@
+.about {
+  height: auto;
+  display: flex;
+  background: rgb(0, 0, 0);
+  flex-direction: column;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+}
+
+
+.content {
+  width: 60%;
+  margin: 80px;
+}
+
+
+h1 {
+  font-size: 80px;
+  font-family: 'Akshar';
+}
+
+h5 {
+  font-family: 'Akshar';
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+h3 {
+  color: rgb(205, 192, 192);
+  font-size: 35px;
+}
+
+
+.section {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.svg {
+  display: flex;
+  justify-content: flex-end;
+}
+ 
+
+@media (max-width: 768px) {
+
+  .content {
+    width: 100%;
+    margin: 20px;
+  }
+
+  h1 {
+    font-size: 40px; 
+    text-align: center;
+  }
+
+  h5 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .svg {
+    justify-content: center;
+    margin-top: 20px;
+  }
+}

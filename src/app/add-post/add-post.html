@@ -1,0 +1,29 @@
+<div class="postdetails">
+  <div class="post">
+    <h2>{{ editId !== null ? 'Edit Post' : 'Add New Post' }}</h2>
+
+    <form>
+      <div>
+        <label><b>Title :</b></label>
+        <input type="text" name="title" [(ngModel)]="title" placeholder="Enter post title" />
+      </div>
+      <br />
+
+      <div>
+        <label><b>Author Name :</b></label>
+        <input type="text" name="author" [(ngModel)]="author" placeholder="Enter author name" />
+      </div>
+      <br />
+
+      <div>
+        <label><b>Description:</b></label>
+        <textarea name="description" rows="4" [(ngModel)]="description" placeholder="Write your post here.."></textarea>
+      </div>
+      <br />
+
+      <button type="button" (click)="savePost()">
+        {{ editId !== null ? 'Update Post' : 'Save Post' }}
+      </button>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+<div class="main-container">
+  <div class="left">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets\image4.png" class="d-block w-100">
+
+        </div>
+        <div class="carousel-item">
+          <img src="assets\image3.png" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="assets\image2.png" class="d-block w-100" alt="...">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="right">
+    <div class="container">
+      <form #loginForm="ngForm" (ngSubmit)="login(loginForm)">
+        <h1 style="margin-left: 13px; color: green;font-size: 60px;margin-bottom: 30px;">Mini Blog</h1>
+
+        <label>Name:</label>
+        <input type="text" name="name" ngModel required #name="ngModel">
+
+        @if (name.invalid && name.touched) {
+        <div style="color:red;">Name is required</div>
+        }
+
+        <br><br>
+        <!-- ngModel form ma data bind mate use kari aapde -->
+         
+        <label>Email:</label>
+        <input type="email" name="email" ngModel required #email="ngModel" placeholder="example@gmail.com">
+
+        @if (email.invalid && email.touched) {
+        <div style="color:red;">Email is required</div>
+        }
+
+        <br><br>
+
+
+        <label>Password:</label>
+        <input type="password" name="password" ngModel required #password="ngModel" minlength="4">
+
+        @if (password.invalid && password.touched) {
+        <div style="color:red;"> minimum length is 4</div>
+        }
+
+        <br><br>
+
+        <button type="submit">Login</button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- ngModel form ma data bind mate use kari aapde -->
